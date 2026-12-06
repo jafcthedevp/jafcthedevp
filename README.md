@@ -24,23 +24,6 @@ Me interesa ese punto donde el código se convierte en algo útil.
 
 Aquí comparto mi trabajo y mi recorrido construyendo software.
 
-<a id="del-problema-al-producto"></a>
-
-## 🚀 Del problema al producto
-
-Mi experiencia gira alrededor de tres tipos de retos:
-
-| 🔗 Conectar | ⚡ Automatizar | 📊 Dar visibilidad |
-| :--- | :--- | :--- |
-| Integrar aplicaciones, APIs y servicios para que la información circule. | Convertir tareas repetitivas en flujos que ahorren trabajo operativo. | Crear paneles e interfaces para entender qué está pasando y actuar. |
-
-Algunas formas en las que lo he llevado a la práctica:
-
-- 🍽️ **Del pedido a la cocina.** Aplicaciones web y móviles para gestionar pedidos, coordinar la atención en tiempo real y organizar el trabajo por roles.
-- 🧾 **Del comprobante al dato.** Procesamiento de pagos con OCR y servicios serverless en AWS, conectado con WhatsApp.
-- 💬 **De la consulta al seguimiento.** Integraciones entre Odoo y WhatsApp Business para automatizar consultas de postventa.
-- 📍 **De la ubicación a la operación.** APIs y paneles para monitorear flotas en tiempo real, con despliegues en contenedores.
-
 <a id="mi-caja-de-herramientas"></a>
 
 ## 🛠️ Mi caja de herramientas
