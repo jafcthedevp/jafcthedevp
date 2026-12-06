@@ -20,7 +20,7 @@ Construyo aplicaciones e integraciones que conectan personas, datos y operacione
 
 Soy desarrollador de software en Lima. Trabajo entre el backend, las interfaces y la nube, acompañando proyectos desde entender la necesidad hasta poner la solución en producción.
 
-Me interesa ese punto donde el código se convierte en algo útil: un pedido que llega a cocina, un comprobante que se procesa automáticamente o una consulta que se resuelve sin hacer esperar a alguien.
+Me interesa ese punto donde el código se convierte en algo útil.
 
 Aquí comparto mi trabajo y mi recorrido construyendo software.
 
